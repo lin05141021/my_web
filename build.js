@@ -2,9 +2,7 @@ import { execSync } from 'child_process';
 import fs from 'fs';
 import path from 'path';
 
-console.log('🚀 [Build] Preparing Vite source index.html from index.dev.html...');
-fs.copyFileSync('index.dev.html', 'index.html');
-
+// index.html is now the single source of truth (index.dev.html removed)
 console.log('⚙️ [Build] Running vite build...');
 execSync('npx vite build', { stdio: 'inherit' });
 
