@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import {
   Mail,
   Phone,
@@ -213,12 +213,12 @@ export default function App() {
                 </div>
                 <p className="cap-card-lead">{cap.lead}</p>
                 <ul className="cap-points-list">
-                  {(cap.points || []).map((pt, idx) => (
+                  {Array.isArray(cap.points) ? cap.points.map((pt, idx) => (
                     <li key={idx}>
                       <span className="cap-check-icon">✓</span>
                       <span>{pt}</span>
                     </li>
-                  ))}
+                  )) : null}
                 </ul>
               </div>
             ))}
