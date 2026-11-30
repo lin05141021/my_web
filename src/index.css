@@ -624,6 +624,17 @@ body {
   margin-bottom: 0.55rem;
 }
 
+.case-documents-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 0.9rem;
+}
+
+.case-documents-row .case-document-link {
+  margin: 0;
+}
+
 .case-document-link {
   display: inline-flex;
   align-items: center;

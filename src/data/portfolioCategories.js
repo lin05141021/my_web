@@ -9,7 +9,6 @@ export const flagshipCases = [
     badges: ["0到1產品規劃", "需求規格 PRD", "Human-in-the-loop"],
     documentLabel: "查看完整規格簡報 (PDF)",
     pdfUrl: "https://drive.google.com/file/d/10Nfr4lOSpch7CxEVjJAjA8EbaiHoIln2/preview",
-    summary: "以降低三方摩擦為核心，將音樂教師的排課、通知、課後紀錄與收帳流程收斂在熟悉的 LINE LIFF 生態圈。",
     themeColor: "#0284c7",
     bgPill: "#e0f2fe",
     breakdown: [
@@ -61,11 +60,10 @@ export const flagshipCases = [
   {
     id: "case-02-bizsonar",
     title: "BizsonarAI 智慧媒合系統（AI Matchmaking MVP）",
-    subtitle: "從展會雙邊資訊落差出發，定義演算法媒合機制並催生首版商用產品。",
+    subtitle: "從展會雙邊資訊落差出發，定義 AI 媒合機制並協同外部工程團隊落地驗證。",
     badges: ["商業痛點定義", "AI 規格規劃", "商用產品 0 到 1"],
     documentLabel: "查看專案簡報 (PDF)",
     pdfUrl: "https://drive.google.com/file/d/1i5iomNDtF3eVgYloXpbfBkOs060tKUNL/preview",
-    summary: "從展會現場的雙邊資訊斷層出發，定義 AI 媒合規格並協同外部工程團隊落地驗證。",
     themeColor: "#6366f1",
     bgPill: "#e0e7ff",
     breakdown: [
@@ -113,54 +111,56 @@ export const flagshipCases = [
   },
   {
     id: "case-01-bpr-sop",
-    title: "展務流程重構與自動化（Exhibition Operations BPR）",
-    subtitle: "重新梳理跨部門資訊流，以自動化工具取代高耗損人工作業",
-    badges: ["BPR 業務流程重組", "內部流程自動化", "年省千小時工時"],
-    documentLabel: "查看重組架構簡報 (PDF)",
-    pdfUrl: "https://drive.google.com/file/d/1Xw5d-Ey5Ej8hPjAvn4CwwvmGLSGOJhnC/preview",
-    summary: "以單一真實數據源重整展務資訊流，降低跨部門溝通耗損，年節省 1,000+ 小時行政工時。",
+    title: "企業 AI 解決方案：展務營運流程重塑與系統化落地",
+    subtitle: "以單一數據中台重建展務流（年省千小時），並以 AI Agent 落地 LINE 現場協同與防呆系統。",
+    badges: ["BPR 流程重構", "AI Agent 協作開發", "年省 1,000+ 小時"],
+    documents: [
+      { label: "查看演進總覽 V1→V2 (PDF)", url: "https://drive.usercontent.google.com/download?id=1l9yVsy_MVvx4Xmiaw3z6vfjL5-NTHqQ5&acrobatPromotionSource=gdrive_chrome-grid#authuser=3&gdriveEmail=kim05141021%40gmail.com" },
+      { label: "02-1 流程重塑數位轉型 V1 (PDF)", url: "https://drive.usercontent.google.com/download?id=1Rz_Ozup902MySe7docd3I5d1YQww-48w&acrobatPromotionSource=gdrive_chrome-grid#authuser=3&gdriveEmail=kim05141021%40gmail.com" },
+      { label: "02-2 AI 導入與系統化 V2 (PDF)", url: "https://drive.usercontent.google.com/download?id=1Hcb20QPkjD-ebhWV3YKWmyZlK2sb9YWL&acrobatPromotionSource=gdrive_chrome-grid#authuser=3&gdriveEmail=kim05141021%40gmail.com" }
+    ],
     themeColor: "#059669",
     bgPill: "#d1fae5",
     breakdown: [
       {
         step: "01",
         label: "01 CONTEXT",
-        content: "大型國際展會需接待 170 團重要外賓與各部會首長，行政高度依賴紙本、多版本試算表與口頭交代。"
+        content: "大型國際展會涵蓋數百家參展商審查、對帳、圖資與外賓接待，行政高度依賴紙本、多版本試算表與口頭交代。"
       },
       {
         step: "02",
         label: "02 PROBLEM",
-        content: "資訊多頭管理導致大量重複人工確認與謄寫，行程變動時容易出錯，且高度依賴個人經驗，新人難以傳承。"
+        content: "資訊多頭管理導致大量重複人工比對與謄寫，異動時極易出錯，且高度依賴資深人員經驗，交接斷層嚴重。"
       },
       {
         step: "03",
         label: "03 DISCOVERY",
-        content: "痛點並非人手不足，而是「缺乏單一真實數據源」，導致團隊大量精力消耗在無效的跨部門溝通上。"
+        content: "痛點並非人手不足，而是「缺乏單一真實數據源與檢核規則」，導致團隊精力消耗在無效的重複確認。"
       },
       {
         step: "04",
         label: "04 MY ROLE",
-        content: "主導痛點梳理、工作流重組、評估導入雲端自動化工具、制定 SOP，並帶領 3 位新進同仁無痛接手。"
+        content: "主導兩階段展務流程重組與系統規格定義：重整表單結構、建立數據資產，並帶領新進同仁無痛接手。"
       },
       {
         step: "05",
         label: "05 SOLUTION",
-        content: "建立統一雲端協作樞紐，設定行程變更自動觸發通知，並將繁複規定精簡為第一線圖解檢核表。"
+        content: "第一階段收斂系統欄位並導入小工具；第二階段導入 AI，整合自動對帳、查核辨識、現場調度等系統化作業。"
       },
       {
         step: "06",
         label: "06 COLLABORATION",
-        content: "先以小規模動線試行讓團隊看見省力效益，化解第一線抗拒；透過耐心陪伴與逐步調整完成落地。"
+        content: "採非侵入式設計，在不更動外部與既有習慣下先局部試行，讓團隊看見省力效益以化解抗拒，逐步完成落地。"
       },
       {
         step: "07",
         label: "07 OUTCOME",
-        content: "每年節省 1,000+ 小時跨組行政耗損，行程失誤歸零，新進同仁能快速獨立接軌業務。"
+        content: "每年節省千小時以上跨組行政耗損，順利承接 4 位離職同仁業務量，團隊人均加班大幅減少且失誤歸零。"
       },
       {
         step: "08",
         label: "08 REFLECTION",
-        content: "數位轉型的本質不是換工具，而是重新釐清事情為何這樣做，並用系統將繁複耗損接管下來。"
+        content: "數位轉型不是導入最新科技，而是釐清需求，讓系統接管重複且規則明確的耗損，把人力釋放到真正需要判斷的地方。"
       }
     ]
   },
@@ -169,7 +169,6 @@ export const flagshipCases = [
     title: "Case 04｜MY TRAIL 數位空間（MY TRAIL: Digital Garden）",
     subtitle: "擺脫傳統履歷框架，從資訊架構到前端實作打造的個人思考展間",
     badges: ["資訊架構 IA", "前端開發實作", "AI 輔助工作流"],
-    summary: "從資訊架構、內容文案到前端部署，打造一個用來展示個人思考脈絡與實作能力的數位展間。",
     themeColor: "#4f46e5",
     bgPill: "#e0e7ff",
     breakdown: [
@@ -222,7 +221,6 @@ export const flagshipCases = [
     badges: ["數據特徵轉譯", "POS 系統數據", "決策儀表板設計"],
     documentLabel: "查看分析成果 (PDF)",
     pdfUrl: "https://drive.google.com/file/d/1RuIMFFgOYPnNcTrUVpkQ8AsmfNSQhcfd/preview",
-    summary: "從門市與總部的不同決策情境出發，將質性需求轉化為資料欄位與分級儀表板原型。",
     themeColor: "#d97706",
     bgPill: "#fef3c7",
     breakdown: [
@@ -275,7 +273,6 @@ export const flagshipCases = [
     badges: ["黑客松提案", "服務流程設計", "完整商業企劃書"],
     documentLabel: "查看完整企劃書 (PDF)",
     pdfUrl: "https://drive.google.com/file/d/1NDxT6rQy7B9hhRlOz2Shc9DZ2-2Ws8cg/preview",
-    summary: "從電梯使用者的無障礙動線出發，同時以出口景點資訊拓展台北捷運 GO App 的使用情境。",
     themeColor: "#0f766e",
     bgPill: "#ccfbf1",
     breakdown: [
@@ -326,9 +323,9 @@ export const capabilities = [
     phase: "UNDERSTAND",
     lead: "先理解問題，從現場與使用者找出真正需求。",
     points: [
-      "20+ 使用者訪談",
-      "第一線流程觀察",
-      "展會痛點梳理"
+      "20+ 場一線深度訪談（零售場域）",
+      "55 份教學者痛點問卷調研",
+      "展會營運斷點與現場觀察"
     ]
   },
   {
@@ -336,9 +333,9 @@ export const capabilities = [
     phase: "DEFINE",
     lead: "把模糊需求整理成可以被執行的方向。",
     points: [
-      "MVP 優先級",
-      "User Flow",
-      "流程與 SOP 重構"
+      "產品規格與人機協同邊界定義",
+      "系統功能與資料庫欄位規劃",
+      "訂定配套 SOP 與防呆風控機制"
     ]
   },
   {
@@ -346,9 +343,9 @@ export const capabilities = [
     phase: "CONNECT",
     lead: "串連不同角色，讓需求能被理解、討論與實現。",
     points: [
-      "Business × Design × Engineering",
-      "工程協作",
-      "技術供應商"
+      "業務 × 設計 × 工程 溝通轉譯",
+      "外部技術夥伴協作開發",
+      "多方利害關係人規格協調"
     ]
   },
   {
@@ -356,10 +353,29 @@ export const capabilities = [
     phase: "DELIVER",
     lead: "不只提出想法，而是推進到實際落地。",
     points: [
-      "AI 媒合系統上線",
-      "MVP 開發",
-      "流程自動化",
-      "年度節省 1,000+ 小時"
+      "展務營運系統落地（年省 1,000+ 小時）",
+      "智慧媒合系統上線（促成 813 場商機）",
+      "雙向教學管理系統原型驗證"
+    ]
+  },
+  {
+    id: "case-06-taipei-metro-go",
+    title: "台北捷運 GO 服務流程重整（黑客松競賽企劃）",
+    subtitle: "在高壓時限內重整乘客動線痛點，產出商業策略與端到端完整企劃書。",
+    badges: ["黑客松提案", "服務流程設計", "完整商業企劃書"],
+    documentLabel: "查看完整企劃書 (PDF)",
+    pdfUrl: "https://drive.google.com/file/d/1NDxT6rQy7B9hhRlOz2Shc9DZ2-2Ws8cg/preview",
+    themeColor: "#0f766e",
+    bgPill: "#ccfbf1",
+    breakdown: [
+      { step: "01", label: "01 CONTEXT", content: "參與 2023 年台北捷運 GO App 優化 UI/UX 設計競賽，與夥伴共同發想如何讓 App 回應更多元的乘車需求，並拓展日常使用情境。" },
+      { step: "02", label: "02 PROBLEM", content: "需要搭乘電梯的乘客，進出捷運站約需一般乘客三倍時間；對行動不便者而言，繞行、尋找指標或在閘門口停下確認方向，都會增加移動負擔。另一方面，列車班距約三分鐘，多數乘客不會為了查班次而特地開啟 App，日常使用理由有限。" },
+      { step: "03", label: "03 DISCOVERY", content: "問題不只在於提供路線資訊，而是讓不同移動能力的乘客都能更順暢完成進出站；同時，若 App 只服務搭車當下的查詢需求，就難以吸引非必要查詢的乘客持續使用。" },
+      { step: "04", label: "04 MY ROLE", content: "主要負責服務流程設計與 Wireframe，將無障礙搭乘情境與拓展 App 使用情境的構想整理為操作流程及介面草圖。" },
+      { step: "05", label: "05 SOLUTION", content: "規劃以最短距離為優先的電梯搭乘路線，減少繞行、找指標及停留確認方向的情況；另提出推薦出口周邊景點資訊，讓 App 不只提供乘車查詢，也能支援目的地探索。" },
+      { step: "06", label: "06 COLLABORATION", content: "與競賽夥伴共同發想服務方向，並由我負責把討論內容轉化為流程設計與 Wireframe，讓無障礙動線及出口資訊構想能在介面中具體呈現。" },
+      { step: "07", label: "07 OUTCOME", content: "完成台北捷運 GO App 優化競賽提案的服務流程與 Wireframe，涵蓋電梯使用者的最短路線規劃及出口周邊景點資訊構想；本案未取得或未記錄競賽名次與量化成效。" },
+      { step: "08", label: "08 REFLECTION", content: "交通是生活的一部分。App 不應只在搭車當下提供資訊，更應融入日常，協助人們事先規劃行程，並將沿途與目的地的探索自然納入移動體驗。" }
     ]
   }
 ];

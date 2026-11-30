@@ -43,17 +43,17 @@ import {
 
 const caseGroups = [
   {
-    title: '流程重組與數位轉型｜Operational BPR & Workflow',
+    title: '企業數位轉型與流程重塑',
     highlight: '深入非標準化組織現場，建立單一數據源與標準化 SOP，消除營運耗損。',
     caseIds: ['case-01-bpr-sop']
   },
   {
-    title: '0 → 1 AI 產品規格與系統落地｜AI Products & System Specs',
+    title: '0 → 1 AI 產品規劃與落地',
     highlight: '從需求出發定義產品邊界，撰寫完整 PRD 並兼顧人機協作閉環。',
     caseIds: ['case-03-musimate', 'case-02-bizsonar']
   },
   {
-    title: '數據特徵轉譯與策略提案｜Data Insights & Hackathon Proposal',
+    title: '體驗設計與數據特徵轉譯',
     highlight: '將現場營運體感轉譯為數據特徵，並具備產出端到端完整企劃書的策略能力。',
     caseIds: ['case-05-ai-demand-forecasting', 'case-06-taipei-metro-go']
   }
@@ -148,9 +148,6 @@ export default function App() {
 
             <p className="section-desc">
               Open to roles where I can connect business needs, people and technology to make things work better.
-            </p>
-            <p className="hero-project-note">
-              本站由個人獨立完成資訊架構（IA）、UI 設計並以 HTML/CSS/JavaScript 原生前端實作落地，實踐端到端的數位產品思維。
             </p>
 
             {/* 三大核心能力 */}
@@ -266,7 +263,31 @@ export default function App() {
                           <p className="case-compact-subtitle">{caseItem.subtitle}</p>
                           <p className="case-compact-summary">{caseItem.summary}</p>
 
-                          {caseItem.pdfUrl ? (
+                          {caseItem.documents ? (
+                            <div className="case-documents-row">
+                              {caseItem.documents.map((doc, i) =>
+                                doc.url ? (
+                                  <a
+                                    key={i}
+                                    className="case-document-link"
+                                    href={doc.url}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                  >
+                                    <FileText aria-hidden="true" />
+                                    {doc.label}
+                                    <ArrowUpRight aria-hidden="true" />
+                                  </a>
+                                ) : (
+                                  <button key={i} className="case-document-link is-unavailable" type="button" disabled>
+                                    <FileText aria-hidden="true" />
+                                    {doc.label}
+                                    <span>連結待補</span>
+                                  </button>
+                                )
+                              )}
+                            </div>
+                          ) : caseItem.pdfUrl ? (
                             <a
                               className="case-document-link"
                               href={caseItem.pdfUrl}
@@ -455,7 +476,7 @@ export default function App() {
             <a href="https://www.linkedin.com/in/enju-lin-a16601244" target="_blank" rel="noopener noreferrer">LinkedIn 個人檔案 ↗</a>
             <a href="https://lin05141021.github.io/my_trail/" target="_blank" rel="noopener noreferrer">🌿 MY TRAIL 思考展間 ↗</a>
           </div>
-          <p className="sub-footer-copy">© 2026 Linda Lin. All rights reserved.</p>
+          <p className="sub-footer-copy">© 2026 En-Ju Lin. Designed & Built Independently via AI-Assisted Workflow.</p>
         </div>
       </footer>
     </div>
